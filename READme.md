@@ -28,6 +28,7 @@ curl "http://localhost:8089/graph/expand?urn=table:orders&readable=true" | jq # 
 - Open **http://localhost:5601**
 - Create a **Graph** workspace for index **`lineage_edges`**
 - Add **Vertices**: fields `src` and `dst`
+- Open `Settings` in right header kibana: set **Significant links** to `false` and **Certainty** to be `1`
 - Seed `table:orders` in the search bar → **Expand** to see neighbors
 
 ### 5) Notes
