@@ -21,7 +21,7 @@ make load   # reads PG lineage_graph → indexes into ES index $INDEX
 ```bash
 make serve &
 # Then:
-curl "http://localhost:${SERVER_PORT}/graph/expand?urn=table:orders" | jq
+curl "http://localhost:8089/graph/expand?urn=table:orders&readable=true" | jq # readable can be omitted
 ```
 
 ### 4) Explore in Kibana Graph UI
